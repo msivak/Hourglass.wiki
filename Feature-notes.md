@@ -1,9 +1,9 @@
 # Controls:
 
-P: Used to pause the clock from the keyboard 
-S: Used to start the clock from the keyboard 
-SPACE: Used to switch players from the keyboard 
-C: Show/hide the config panel
+* P: Used to pause the clock from the keyboard
+* S: Used to start the clock from the keyboard 
+* SPACE: Used to switch players from the keyboard 
+* C: Show/hide the config panel
 
 Design choice notes -Time should be maintained on the Arduino because then it is OS independent and above all else we want the output the players see to be accurate -To handle turn extensions when time expires hitting the pause button will give the extension
 
